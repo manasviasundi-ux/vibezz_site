@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vibezz - Mood Based Music</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="logo">Vibezz</div>
+        <p class="subtitle">Pick your mood. Get your vibe.</p>
+      </header>
+
+      <main class="main">
+        <section class="mood-selector">
+          <h2>Select your mood</h2>
+          <div class="mood-buttons">
+            <button class="mood-btn" data-mood="happy">
+              <span class="emoji">😄</span>
+              <span class="label">Happy</span>
+            </button>
+            <button class="mood-btn" data-mood="calm">
+              <span class="emoji">😴</span>
+              <span class="label">Calm</span>
+            </button>
+            <button class="mood-btn" data-mood="angry">
+              <span class="emoji">😡</span>
+              <span class="label">Angry</span>
+            </button>
+            <button class="mood-btn" data-mood="excited">
+              <span class="emoji">🤩</span>
+              <span class="label">Excited</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="mood-output">
+          <div class="mood-tag" id="moodTag">How are you feeling today?</div>
+
+          <div class="cards">
+            <article class="card playlist-card">
+              <h3>Playlist suggestion</h3>
+              <ul id="playlistList" class="playlist-list">
+                <li class="placeholder">Pick a mood to get song suggestions ✨</li>
+              </ul>
+            </article>
+
+            <article class="card colors-card">
+              <h3>Colors for your vibe</h3>
+              <div id="colorSwatches" class="color-swatches">
+                <!-- Filled by JavaScript -->
+              </div>
+            </article>
+
+            <article class="card quote-card">
+              <h3>Quote for this mood</h3>
+              <p id="quoteText" class="quote-text">
+                Your quote will appear here once you choose a mood.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Made for vibes only 🎧</span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

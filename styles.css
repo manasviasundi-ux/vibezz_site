@@ -1,0 +1,231 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top left, #15151f, #050510 55%, #02010a);
+  color: #f7f7ff;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 1100px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #b0b3ff;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mood-selector {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 18px;
+  padding: 18px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+}
+
+.mood-selector h2 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.mood-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.mood-btn {
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: radial-gradient(circle at 0% 0%, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  padding: 9px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #f5f5ff;
+  cursor: pointer;
+  transition: all 0.18s ease-out;
+  font-size: 0.9rem;
+}
+
+.mood-btn .emoji {
+  font-size: 1.2rem;
+}
+
+.mood-btn .label {
+  font-weight: 500;
+}
+
+.mood-btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, 0.28);
+  background: radial-gradient(circle at 0% 0%, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.03));
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.mood-btn.active {
+  border-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3), 0 14px 30px rgba(0, 0, 0, 0.5);
+}
+
+.mood-output {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mood-tag {
+  align-self: flex-start;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.85rem;
+  color: #d2d5ff;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: linear-gradient(145deg, rgba(17, 20, 45, 0.98), rgba(9, 10, 25, 0.98));
+  border-radius: 20px;
+  padding: 16px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.playlist-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+.playlist-item-title {
+  font-weight: 500;
+}
+
+.playlist-item-artist {
+  font-size: 0.8rem;
+  color: #b9bbf5;
+}
+
+.playlist-item-tag {
+  font-size: 0.75rem;
+  color: #9ca3ff;
+}
+
+.placeholder {
+  color: #9599d6;
+  font-size: 0.9rem;
+}
+
+.color-swatches {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.swatch {
+  flex: 1;
+  height: 60px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.swatch-label {
+  position: absolute;
+  bottom: 6px;
+  left: 8px;
+  right: 8px;
+  font-size: 0.7rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.quote-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #e5e8ff;
+}
+
+.footer {
+  font-size: 0.8rem;
+  color: #787cbd;
+  padding-top: 4px;
+  border-top: 1px dashed rgba(120, 124, 189, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 18px 14px 16px;
+  }
+
+  .mood-buttons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card {
+    padding: 14px 14px;
+  }
+}
+
+
